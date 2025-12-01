@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "owo-tracker",
-    "slug": "owo-tracker",
+    "name": "bonus-budget",
+    "slug": "bonus-budget",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "owotracker",
+    "scheme": "bonusbudget",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
